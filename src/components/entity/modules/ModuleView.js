@@ -1,5 +1,7 @@
 import { StyleSheet, Text, View } from "react-native";
 import FullWidthImage from "react-native-fullwidth-image";
+import { Button, ButtonTray } from "../../UI/Button";
+import Icons from "../../UI/Icons.js";
 
 const ModuleView = ({ module, onSelect }) => {
   // Initialisations
@@ -23,6 +25,16 @@ const ModuleView = ({ module, onSelect }) => {
           <Text style={styles.dimText}> (Module Leader)</Text>
         </Text>
       </View>
+
+      <ButtonTray>
+        <Button icon={<Icons.Edit />} label="Modify" />
+        <Button
+          icon={<Icons.Delete />}
+          label="Delete"
+          styleButton={{ backgroundColor: "mistyrose" }}
+          styleLabel={{ color: "darkred" }}
+        />
+      </ButtonTray>
     </View>
   );
 };
